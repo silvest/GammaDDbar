@@ -5254,10 +5254,10 @@ void MixingModel::Add_other_meas()
 
   //-------------------------------------- BESIII Branching ratios -------------------------------------------------------------------------
   // https://arxiv.org/pdf/2503.19542
-  // Branching ratios DCS/CF
-  meas.insert(pair<string, dato>("BESIII_2503.19542_BrDKpi", dato(0.328, 0.027))); // D -> Kpi
-  meas.insert(pair<string, dato>("BESIII_2503.19542_BrDK3pi", dato(0.289, 0.028))); // D -> K3pi
-  meas.insert(pair<string, dato>("BESIII_2503.19542_BrDKpipi0", dato(0.212, 0.021))); // D -> Kpipi0
+  // Table 6 quotes DCS/CF ratios in percent; the likelihood uses fractions.
+  meas.insert(pair<string, dato>("BESIII_2503.19542_BrDKpi", dato(0.00328, 0.00027))); // D -> Kpi
+  meas.insert(pair<string, dato>("BESIII_2503.19542_BrDK3pi", dato(0.00289, 0.00028))); // D -> K3pi
+  meas.insert(pair<string, dato>("BESIII_2503.19542_BrDKpipi0", dato(0.00212, 0.00021))); // D -> Kpipi0
 
 
 
